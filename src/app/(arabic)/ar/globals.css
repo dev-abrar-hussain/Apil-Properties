@@ -1,0 +1,319 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  direction: rtl; /* Sets the entire document's text flow to right-to-left */
+}
+
+/* Mirror only directional controls; other icons keep their original geometry. */
+html[dir="rtl"] :is(
+  .lucide-arrow-right,
+  .lucide-arrow-left,
+  .lucide-circle-arrow-right,
+  .lucide-circle-arrow-left,
+  .lucide-move-right,
+  .lucide-move-left,
+  .rtl-directional-icon
+) {
+  scale: -1 1;
+}
+
+@layer base {
+  body {
+    @apply text-[18px] leading-[26px] text-black font-normal font-inter;
+  }
+  h1,
+  h2 {
+    @apply font-figtree;
+  }
+
+  /* Hide number input arrows for Chrome, Safari, Edge, Opera */
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none !important;
+    margin: 0;
+  }
+
+  /* Hide number input arrows for Firefox */
+  input[type="number"] {
+    -moz-appearance: textfield !important;
+  }
+}
+
+#nprogress .bar {
+  background: #f3b704 !important;
+  height: 2px !important;
+}
+
+/* Custom container fixes */
+.custom-container {
+  @apply w-full mx-auto px-4 md:px-[30px] lg:px-[20px] xl:px-[60px] 2xl:px-[70px];
+}
+
+@media (min-width: 1024px) {
+  .custom-container {
+    max-width: 1200px; /* Adjust for larger screens */
+  }
+}
+
+@media (min-width: 1280px) {
+  .custom-container {
+    max-width: 1400px; /* Adjust for extra large screens */
+  }
+}
+
+@media (min-width: 1440px) {
+  .custom-container {
+    max-width: 1920px; /* Let shared full-width sections span large laptop screens */
+  }
+}
+
+/* Custom Class for Styling Rich Editor Content */
+.rich-editor-content {
+  font-size: 16px;
+  line-height: 24px;
+  color: #000000;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overflow-wrap: anywhere;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Bold text */
+.rich-editor-content strong,
+.rich-editor-content b {
+  font-weight: bold;
+  color: #000000;
+}
+/* bold link */
+.rich-editor-content a strong,
+.rich-editor-content a b {
+  font-weight: bold;
+  color: #e7632b !important;
+}
+
+/* Italic text */
+.rich-editor-content em,
+.rich-editor-content i {
+  font-style: italic;
+  color: #555;
+}
+
+/* Headings */
+.rich-editor-content h1 {
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  font-family: Figtree, sans-serif;
+  color: black;
+}
+
+.rich-editor-content h2 {
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: bold;
+  margin-bottom: 14px;
+  font-family: Figtree, sans-serif;
+  color: black;
+}
+
+.rich-editor-content h3 {
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  font-family: Figtree, sans-serif;
+  color: black;
+}
+
+/* Unordered List (Bulleted) */
+.rich-editor-content ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+/* Ordered List (Numbered) */
+.rich-editor-content ol {
+  list-style-type: decimal;
+  padding-left: 20px;
+}
+
+/* List Items */
+.rich-editor-content li {
+  margin-bottom: 8px;
+}
+
+/* Keep rich-content links consistent with the English website, including
+   nested editor spans that carry their own inline text colour. */
+.rich-editor-content a,
+.rich-editor-content a span,
+.rich-editor-content a strong,
+.rich-editor-content a b {
+  color: #e7632b !important;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.rich-editor-content a:hover,
+.rich-editor-content a:hover span,
+.rich-editor-content a:hover strong,
+.rich-editor-content a:hover b {
+  color: #113564 !important;
+  text-decoration: underline;
+}
+
+/* Blockquotes */
+.rich-editor-content blockquote {
+  border-left: 4px solid #ddd;
+  padding-left: 16px;
+  margin-left: 0;
+  font-style: italic;
+  color: #555;
+}
+
+/* Code */
+.rich-editor-content code {
+  font-family: monospace;
+  background-color: #f7f7f7;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+.rich-editor-content img {
+  width: 100%;
+  height: 360px !important;
+  /* object-fit: fill; */
+  object-fit: fill;
+  border-radius: 16px !important;
+  border: 1px solid #e7632b;
+}
+
+.rich-editor-content table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  margin: 22px 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border: 1px solid #d8dee8;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(13, 24, 60, 0.08);
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.rich-editor-content figure.table,
+.rich-editor-content .table {
+  max-width: 100%;
+  margin: 22px 0;
+  overflow-x: visible;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.rich-editor-content figure.table table,
+.rich-editor-content .table table {
+  margin: 0;
+}
+
+.rich-editor-content thead {
+  background: #f7f4ea;
+}
+
+.rich-editor-content th,
+.rich-editor-content td {
+  min-width: 0;
+  border-left: 1px solid #d8dee8;
+  border-bottom: 1px solid #d8dee8;
+  padding: 13px 15px;
+  text-align: right;
+  vertical-align: top;
+  color: #0d183c;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.rich-editor-content th {
+  background: #f7f4ea;
+  color: #0d183c;
+  font-weight: 700;
+}
+
+.rich-editor-content tr:last-child td {
+  border-bottom: 0;
+}
+
+.rich-editor-content th:last-child,
+.rich-editor-content td:last-child {
+  border-left: 0;
+}
+
+.rich-editor-content tbody tr:nth-child(even) {
+  background: #fbfcff;
+}
+
+.rich-editor-content caption {
+  margin-bottom: 10px;
+  color: #4b5563;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: right;
+}
+
+@media (max-width: 767px) {
+  .rich-editor-content figure.table,
+  .rich-editor-content .table {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #9ca3af #f3f4f6;
+    padding-bottom: 8px;
+  }
+
+  .rich-editor-content > table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #9ca3af #f3f4f6;
+  }
+
+  .rich-editor-content table {
+    min-width: 640px;
+    table-layout: auto;
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .rich-editor-content th,
+  .rich-editor-content td {
+    min-width: 140px;
+    padding: 11px 12px;
+  }
+
+  .rich-editor-content figure.table::-webkit-scrollbar,
+  .rich-editor-content .table::-webkit-scrollbar,
+  .rich-editor-content > table::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  .rich-editor-content figure.table::-webkit-scrollbar-track,
+  .rich-editor-content .table::-webkit-scrollbar-track,
+  .rich-editor-content > table::-webkit-scrollbar-track {
+    background: #f3f4f6;
+    border-radius: 999px;
+  }
+
+  .rich-editor-content figure.table::-webkit-scrollbar-thumb,
+  .rich-editor-content .table::-webkit-scrollbar-thumb,
+  .rich-editor-content > table::-webkit-scrollbar-thumb {
+    background: #9ca3af;
+    border-radius: 999px;
+  }
+}
