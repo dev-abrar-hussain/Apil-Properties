@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://www.apilproperties.com/sitemaps/properties-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.apilproperties.com/sitemaps/projects-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.apilproperties.com/sitemaps/country-greece-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.apilproperties.com/sitemaps/country-uae-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.apilproperties.com/sitemaps/country-greece-city-athens-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.apilproperties.com/sitemaps/country-uae-city-abu-dhabi-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.apilproperties.com/sitemaps/country-uae-city-dubai-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.apilproperties.com/sitemaps/country-uae-city-ras-al-khaimah-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.apilproperties.com/sitemaps/country-uae-city-sharjah-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.apilproperties.com/sitemaps/country-uae-city-umm-al-quwain-sitemap.xml</loc>
+  </sitemap>
+</sitemapindex>

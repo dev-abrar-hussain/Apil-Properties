@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Amlak AI Science Teacher - Life Processes in Plants</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --primary-light: #818cf8;
+            --secondary: #8b5cf6;
+            --accent: #f59e0b;
+            --success: #10b981;
+            --danger: #ef4444;
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-card: #1e293b;
+            --text-primary: #f1f5f9;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --shadow: rgba(0, 0, 0, 0.3);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideIn {
+            from { transform: translateX(-20px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(99, 102, 241, 0.4); }
+            50% { box-shadow: 0 0 30px rgba(99, 102, 241, 0.8); }
+        }
+
+        @keyframes wave {
+            0% { transform: scaleY(1); }
+            50% { transform: scaleY(1.5); }
+            100% { transform: scaleY(1); }
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: var(--text-primary);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(99, 102, 241, 0.1) 0%, transparent 70%);
+            animation: pulse 8s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        .app {
+            width: 100%;
+            max-width: 1200px;
+            background: var(--bg-card);
+            border-radius: 24px;
+            box-shadow: 0 25px 50px -12px var(--shadow);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            max-height: 90vh;
+            border: 1px solid var(--border);
+            position: relative;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        header {
+            padding: 32px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            border-bottom: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            background: linear-gradient(135deg, #ffffff 0%, #e0e7ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            position: relative;
+        }
+
+        header p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.95rem;
+            position: relative;
+        }
+
+        .controls {
+            padding: 24px 32px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+            background: var(--bg-secondary);
+        }
+
+        button {
+            padding: 12px 24px;
+            border-radius: 12px;
+            border: none;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        button::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        button:active::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        button.primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+        }
+
+        button.primary:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.6);
+        }
+
+        button.secondary {
+            background: rgba(99, 102, 241, 0.1);
+            color: var(--primary-light);
+            border: 2px solid var(--primary);
+        }
+
+        button.secondary:hover:not(:disabled) {
+            background: rgba(99, 102, 241, 0.2);
+            transform: translateY(-2px);
+        }
+
+        button.ghost {
+            background: transparent;
+            border: 1px solid var(--border);
+            color: var(--text-secondary);
+        }
+
+        button.ghost:hover:not(:disabled) {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            box-shadow: none;
+        }
+
+        select {
+            padding: 12px 16px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            font-size: 0.95rem;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-width: 200px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        select:hover:not(:disabled) {
+            border-color: var(--primary);
+        }
+
+        select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+        }
+
+        .status {
+            margin-left: auto;
+            font-size: 0.9rem;
+            padding: 8px 16px;
+            border-radius: 20px;
+            background: rgba(99, 102, 241, 0.1);
+            color: var(--primary-light);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .status::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--success);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .status.disconnected::before {
+            background: var(--danger);
+        }
+
+        .conversation {
+            flex: 1;
+            padding: 32px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            background: var(--bg-primary);
+            scrollbar-width: thin;
+            scrollbar-color: var(--border) var(--bg-primary);
+        }
+
+        .conversation::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .conversation::-webkit-scrollbar-track {
+            background: var(--bg-primary);
+        }
+
+        .conversation::-webkit-scrollbar-thumb {
+            background: var(--border);
+            border-radius: 4px;
+        }
+
+        .conversation::-webkit-scrollbar-thumb:hover {
+            background: var(--primary);
+        }
+
+        .bubble {
+            max-width: 75%;
+            padding: 16px 20px;
+            border-radius: 18px;
+            line-height: 1.6;
+            box-shadow: 0 4px 12px var(--shadow);
+            animation: slideIn 0.4s ease-out;
+            position: relative;
+        }
+
+        .bubble.user {
+            margin-left: auto;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            border-bottom-right-radius: 4px;
+        }
+
+        .bubble.tutor {
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+            border-left: 4px solid var(--primary);
+            border-bottom-left-radius: 4px;
+        }
+
+        .bubble.answer {
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+            border-left: 4px solid var(--accent);
+            border-bottom-left-radius: 4px;
+        }
+
+        .bubble.resume {
+            background: rgba(37, 99, 235, 0.1);
+            border-left: 4px solid #2563eb;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+
+        .bubble.meta {
+            align-self: center;
+            background: rgba(99, 102, 241, 0.1);
+            box-shadow: none;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            padding: 8px 16px;
+            border-radius: 12px;
+        }
+
+        .meter {
+            height: 8px;
+            background: var(--bg-primary);
+            border-radius: 8px;
+            overflow: hidden;
+            flex: 1 1 150px;
+            max-width: 200px;
+            border: 1px solid var(--border);
+        }
+
+        .meter span {
+            display: block;
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
+            width: 0%;
+            transition: width 0.05s ease;
+            border-radius: 8px;
+        }
+
+        .footer {
+            padding: 16px 32px;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            border-top: 1px solid var(--border);
+            background: var(--bg-secondary);
+        }
+
+        .log {
+            font-family: 'Fira Code', 'Courier New', monospace;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            max-height: 100px;
+            overflow-y: auto;
+            flex: 1;
+        }
+
+        @media (max-width: 768px) {
+            .app {
+                max-height: 95vh;
+                border-radius: 16px;
+            }
+
+            header {
+                padding: 24px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .controls, .conversation, .footer {
+                padding: 16px;
+            }
+
+            .bubble {
+                max-width: 90%;
+            }
+
+            .status {
+                margin-left: 0;
+                flex-basis: 100%;
+            }
+        }
+
+        /* Loading animation */
+        .loading-dots {
+            display: inline-flex;
+            gap: 4px;
+        }
+
+        .loading-dots span {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--primary);
+            animation: wave 1s ease-in-out infinite;
+        }
+
+        .loading-dots span:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+
+        .loading-dots span:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+
+        /* Audio visualizer bars */
+        .audio-viz {
+            display: flex;
+            align-items: center;
+            gap: 3px;
+            height: 24px;
+        }
+
+        .audio-viz span {
+            width: 3px;
+            height: 100%;
+            background: var(--primary);
+            border-radius: 2px;
+            animation: wave 0.8s ease-in-out infinite;
+        }
+
+        .audio-viz span:nth-child(1) { animation-delay: 0s; }
+        .audio-viz span:nth-child(2) { animation-delay: 0.1s; }
+        .audio-viz span:nth-child(3) { animation-delay: 0.2s; }
+        .audio-viz span:nth-child(4) { animation-delay: 0.3s; }
+        .audio-viz span:nth-child(5) { animation-delay: 0.4s; }
+    </style>
+</head>
+<body>
+<div class="app">
+    <header>
+        <h1>🌱 Amlak AI Science Teacher</h1>
+        <p>Explore Life Processes in Plants with AI-powered voice interaction</p>
+    </header>
+    <div class="controls">
+        <button id="connect" class="primary">🚀 Connect</button>
+        <button id="disconnect" class="ghost" disabled>🔌 Disconnect</button>
+        <select id="topic-select" disabled>
+            <option value="">📚 Select a topic…</option>
+        </select>
+        <button id="ask" class="secondary" disabled>🙋 Ask Question</button>
+        <button id="submit-question" class="secondary" disabled>📤 Submit Question</button>
+        <div class="meter" title="Audio Input Level"><span id="level"></span></div>
+        <div class="status disconnected" id="status">Disconnected</div>
+    </div>
+    <div class="conversation" id="conversation"></div>
+    <div class="footer">
+        <div class="log" id="log"></div>
+    </div>
+</div>
+<script>
+(() => {
+    const WS_SCHEME = (location.protocol === 'https:') ? 'wss' : 'ws';
+    const WS_HOST   = window.API_HOST || location.hostname; // or "83.111.242.6"
+    const WS_PORT   = window.API_PORT || 3000;
+    const WS_URL    = (window.API_BASE || `${WS_SCHEME}://${WS_HOST}:${WS_PORT}`) + "/teach_voice";
+
+    const TARGET_RATE = 16000;
+    const PLAYBACK_RATE = 24000;
+
+    const connectBtn = document.getElementById('connect');
+    const disconnectBtn = document.getElementById('disconnect');
+    const topicSelect = document.getElementById('topic-select');
+    const askBtn = document.getElementById('ask');
+    const submitBtn = document.getElementById('submit-question');
+    const conversation = document.getElementById('conversation');
+    const statusEl = document.getElementById('status');
+    const logEl = document.getElementById('log');
+    const levelBar = document.getElementById('level');
+
+    let ws = null;
+    let audioCtx = null;
+    let playbackCtx = null;
+    let processor = null;
+    let sourceNode = null;
+    let mediaStream = null;
+    let audioQueue = Promise.resolve();
+    let currentSources = [];
+    let awaitingQuestion = false;
+    let activeStreamKind = null;
+    let currentTopic = null;
+
+    function appendBubble(role, text) {
+        if (!text) return;
+        const el = document.createElement('div');
+        el.className = 'bubble';
+        if (role === 'user') {
+            el.classList.add('user');
+        } else if (role === 'answer') {
+            el.classList.add('answer');
+        } else if (role === 'resume') {
+            el.classList.add('resume');
+        } else if (role === 'meta') {
+            el.classList.add('meta');
+        } else {
+            el.classList.add('tutor');
+        }
+        el.textContent = text;
+        conversation.appendChild(el);
+        conversation.scrollTop = conversation.scrollHeight;
+    }
+
+    function appendMeta(text) {
+        appendBubble('meta', text);
+    }
+
+    function updateStatus(text) {
+        statusEl.textContent = text;
+        if (text.toLowerCase().includes('disconnect')) {
+            statusEl.classList.add('disconnected');
+        } else {
+            statusEl.classList.remove('disconnected');
+        }
+    }
+
+    function addLog(msg) {
+        const time = new Date().toLocaleTimeString();
+        logEl.textContent = `[${time}] ${msg}\n` + logEl.textContent;
+    }
+
+    function stopPlaybackQueue() {
+        if (currentSources && currentSources.length > 0) {
+            currentSources.forEach(src => {
+                try {
+                    src.stop(0);
+                    src.disconnect();
+                } catch (_) {}
+            });
+            currentSources = [];
+        }
+        audioQueue = Promise.resolve();
+        activeStreamKind = null;
+    }
+
+    function suspendPlayback() {
+        stopPlaybackQueue();
+    }
+
+    function playPCM24k(arrayBuffer) {
+        if (!playbackCtx) {
+            playbackCtx = new AudioContext({ sampleRate: PLAYBACK_RATE });
+        }
+        if (playbackCtx.state === 'suspended') {
+            playbackCtx.resume();
+        }
+        const samples = new Int16Array(arrayBuffer);
+        const floatSamples = new Float32Array(samples.length);
+        for (let i = 0; i < samples.length; i++) {
+            floatSamples[i] = samples[i] / 0x8000;
+        }
+        const buffer = playbackCtx.createBuffer(1, floatSamples.length, PLAYBACK_RATE);
+        buffer.copyToChannel(floatSamples, 0, 0);
+
+        audioQueue = audioQueue.then(() => new Promise(resolve => {
+            const src = playbackCtx.createBufferSource();
+            src.buffer = buffer;
+            src.connect(playbackCtx.destination);
+            currentSources.push(src);
+            src.onended = () => {
+                currentSources = currentSources.filter(s => s !== src);
+                resolve();
+            };
+            src.start();
+        }));
+    }
+
+    function handleServerEvent(msg) {
+        switch (msg.type) {
+            case 'topic_list':
+                topicSelect.innerHTML = '<option value="">📚 Select a topic…</option>';
+                if (msg.topics && msg.topics.length) {
+                    msg.topics.forEach(t => {
+                        const opt = document.createElement('option');
+                        opt.value = t.id;
+                        opt.textContent = t.title;
+                        topicSelect.appendChild(opt);
+                    });
+                }
+                topicSelect.disabled = false;
+                break;
+
+            case 'voice_style_ready':
+                addLog('Voice style loaded');
+                break;
+
+            case 'topic_configured':
+                appendMeta(`📘 ${msg.title || 'Topic loaded'}`);
+                currentTopic = { id: msg.topic_id, title: msg.title };
+                askBtn.disabled = false;
+                break;
+
+            case 'full_chapter_started':
+                appendMeta(`📚 Starting Full Chapter (${msg.total_topics} topics)`);
+                appendMeta(`📘 Topic 1/${msg.total_topics}: ${msg.current_topic.title}`);
+                currentTopic = msg.current_topic;
+                askBtn.disabled = false;
+                break;
+
+            case 'topic_advanced':
+                appendMeta(`✅ Topic completed!`);
+                appendMeta(`📘 Topic ${msg.current_topic_index}/${msg.total_topics}: ${msg.current_topic.title}`);
+                currentTopic = msg.current_topic;
+                break;
+
+            case 'full_chapter_completed':
+                appendMeta('🎉 ' + msg.message);
+                currentTopic = null;
+                break;
+
+            case 'tts_start':
+                activeStreamKind = msg.kind || 'generic';
+                if (msg.text && msg.kind !== 'welcome') {
+                    const role = (msg.kind === 'answer') ? 'answer' : (msg.kind === 'resume') ? 'resume' : 'tutor';
+                    appendBubble(role, msg.text);
+                }
+                break;
+
+            case 'tts_end':
+                activeStreamKind = null;
+                updateStatus('Standing by');
+                if (!awaitingQuestion && currentTopic) {
+                    askBtn.disabled = false;
+                }
+                break;
+
+            case 'tts_cancelled':
+                activeStreamKind = null;
+                if (!awaitingQuestion && currentTopic) {
+                    askBtn.disabled = false;
+                }
+                break;
+
+            case 'listening':
+                if (msg.status === 'ready') {
+                    appendMeta('🎤 Ask your question now.');
+                    updateStatus('Listening...');
+                } else if (msg.status === 'already_listening') {
+                    appendMeta('ℹ️ Already listening for your question.');
+                } else if (msg.status === 'stopped') {
+                    appendMeta('✅ Done listening.');
+                    awaitingQuestion = false;
+                    submitBtn.disabled = true;
+                    askBtn.disabled = false;
+                    updateStatus('Standing by');
+                } else if (msg.status === 'waiting') {
+                    appendMeta('🔊 Still listening…');
+                }
+                break;
+
+            case 'student_speech':
+                appendBubble('user', msg.text);
+                break;
+
+            case 'processing_speech':
+                updateStatus('Processing...');
+                break;
+
+            case 'speech_ignored':
+                if (msg.reason === 'too_short') {
+                    appendMeta('⚠️ Too short. Try speaking longer.');
+                } else {
+                    appendMeta('⚠️ Unclear or noise. Try again.');
+                }
+                break;
+
+            case 'answer_complete':
+                updateStatus('Answer complete');
+                break;
+
+            case 'error':
+                appendMeta(`❌ Error: ${msg.message}`);
+                addLog('Error: ' + msg.message);
+                break;
+
+            default:
+                break;
+        }
+    }
+
+    connectBtn.addEventListener('click', async () => {
+        if (ws) return;
+
+        try {
+            mediaStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        } catch (err) {
+            alert('Microphone access denied: ' + err.message);
+            return;
+        }
+
+        audioCtx = new AudioContext({ sampleRate: TARGET_RATE });
+        sourceNode = audioCtx.createMediaStreamSource(mediaStream);
+        processor = audioCtx.createScriptProcessor(4096, 1, 1);
+
+        processor.onaudioprocess = (e) => {
+            const inputData = e.inputBuffer.getChannelData(0);
+            const i16 = new Int16Array(inputData.length);
+            let max = 0;
+            for (let i = 0; i < inputData.length; i++) {
+                const s = Math.max(-1, Math.min(1, inputData[i]));
+                i16[i] = s < 0 ? s * 0x8000 : s * 0x7FFF;
+                max = Math.max(max, Math.abs(s));
+            }
+            levelBar.style.width = (max * 100) + '%';
+            if (ws && ws.readyState === WebSocket.OPEN) {
+                ws.send(i16.buffer);
+            }
+        };
+
+        sourceNode.connect(processor);
+        processor.connect(audioCtx.destination);
+
+        ws = new WebSocket(WS_URL);
+        ws.binaryType = 'arraybuffer';
+
+        ws.onopen = () => {
+            updateStatus('Connected');
+            connectBtn.disabled = true;
+            disconnectBtn.disabled = false;
+            addLog('Connected to teacher');
+        };
+
+        ws.onmessage = (event) => {
+            if (typeof event.data === 'string') {
+                try {
+                    const msg = JSON.parse(event.data);
+                    handleServerEvent(msg);
+                } catch (_) {}
+            } else {
+                playPCM24k(event.data);
+            }
+        };
+
+        ws.onerror = (err) => {
+            addLog('WebSocket error');
+            console.error(err);
+        };
+
+        ws.onclose = () => {
+            updateStatus('Disconnected');
+            connectBtn.disabled = false;
+            disconnectBtn.disabled = true;
+            topicSelect.disabled = true;
+            askBtn.disabled = true;
+            submitBtn.disabled = true;
+            addLog('Disconnected from teacher');
+            ws = null;
+        };
+    });
+
+    disconnectBtn.addEventListener('click', () => {
+        if (ws) {
+            ws.close();
+            ws = null;
+        }
+        if (processor) {
+            processor.disconnect();
+            sourceNode.disconnect();
+            processor = null;
+            sourceNode = null;
+        }
+        if (audioCtx) {
+            audioCtx.close();
+            audioCtx = null;
+        }
+        if (mediaStream) {
+            mediaStream.getTracks().forEach(track => track.stop());
+            mediaStream = null;
+        }
+        stopPlaybackQueue();
+    });
+
+    topicSelect.addEventListener('change', () => {
+        if (!ws || ws.readyState !== WebSocket.OPEN) return;
+        const topicId = topicSelect.value;
+        if (!topicId) return;
+
+        suspendPlayback();
+        appendMeta('📘 Loading topic…');
+        ws.send(JSON.stringify({ cmd: 'select_topic', topic_id: topicId }));
+        updateStatus('Loading topic…');
+    });
+
+    askBtn.addEventListener('click', () => {
+        if (!ws || ws.readyState !== WebSocket.OPEN) return;
+
+        askBtn.disabled = true;
+        submitBtn.disabled = false;
+        stopPlaybackQueue();
+        activeStreamKind = null;
+        appendMeta('✋ Stopping teacher - listening for your question…');
+        updateStatus('Interrupting teacher...');
+        awaitingQuestion = true;
+        ws.send(JSON.stringify({ cmd: 'ask_question' }));
+
+        setTimeout(() => {
+            if (awaitingQuestion) {
+                updateStatus('Listening for your question…');
+            }
+        }, 200);
+    });
+
+    submitBtn.addEventListener('click', () => {
+        if (!ws || ws.readyState !== WebSocket.OPEN) return;
+        ws.send(JSON.stringify({ cmd: 'process_audio' }));
+        submitBtn.disabled = true;
+        updateStatus('Processing question...');
+    });
+})();
+</script>
+</body>
+</html>

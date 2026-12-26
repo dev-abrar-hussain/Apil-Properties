@@ -1,0 +1,207 @@
+# APIL Properties
+
+> UAE real estate agency offering property listings, off-plan projects, market guides, investment tools, and advisory services.
+
+## Company
+
+- [Home](https://www.apilproperties.com/): Main landing page and property search
+- [About](https://www.apilproperties.com/about): Company background and services
+- [Contact](https://www.apilproperties.com/uae/contact): Contact details and inquiry form
+- [List Your Property](https://www.apilproperties.com/list-your-property): Submit a property for sale or rent
+- [AI Real Estate Agent](https://www.apilproperties.com/ai-real-estate-agent): AI-powered property search assistant
+- [Best Real Estate Agent Dubai](https://www.apilproperties.com/best-real-estate-agent-dubai): Agency overview and credentials
+- [Best Project](https://www.apilproperties.com/best-project): Featured/best project page
+- [Privacy Policy](https://www.apilproperties.com/privacy-policy)
+- [Terms and Conditions](https://www.apilproperties.com/terms-and-conditions)
+
+## Tools
+
+- [Mortgage Calculator](https://www.apilproperties.com/mortgage): Mortgage estimation tool
+- [Price Tracker](https://www.apilproperties.com/price-tracker): Property price trend tracker
+- [Tools Hub](https://www.apilproperties.com/tools): Overview of all calculators and tools
+- [ROI Calculator](https://www.apilproperties.com/tools/roi): Return-on-investment calculator
+- [Map View](https://www.apilproperties.com/map-view): Interactive property map search
+- [Best Payment Plans](https://www.apilproperties.com/best-payment-plans): Compare developer payment plans
+- [Best ROI Areas](https://www.apilproperties.com/best-roi): Highest ROI areas in UAE
+- [Hot Deals](https://www.apilproperties.com/hot-deals): Featured discounted listings
+- [Luxury Properties](https://www.apilproperties.com/luxury-properties): Curated luxury listings
+
+## Properties (general listing hubs)
+
+- [All Properties](https://www.apilproperties.com/properties): General property listing hub
+
+## Buy, Resale & Off-Plan — UAE-wide
+
+- [UAE Properties for Sale](https://www.apilproperties.com/uae/sale)
+- [UAE Resale Properties](https://www.apilproperties.com/uae/resale)
+- [UAE Off-Plan Properties](https://www.apilproperties.com/uae/offplan)
+- UAE-wide sale by type: [Apartment](https://www.apilproperties.com/uae/sale/apartment) · [Penthouse](https://www.apilproperties.com/uae/sale/penthouse) · [Townhouse](https://www.apilproperties.com/uae/sale/townhouse) · [Villa](https://www.apilproperties.com/uae/sale/villa) · [Mansions](https://www.apilproperties.com/uae/sale/mansions)
+- UAE-wide resale by type: [Apartment](https://www.apilproperties.com/uae/resale/apartment) · [Penthouse](https://www.apilproperties.com/uae/resale/penthouse) · [Townhouse](https://www.apilproperties.com/uae/resale/townhouse) · [Villa](https://www.apilproperties.com/uae/resale/villa) · [Mansions](https://www.apilproperties.com/uae/resale/mansions)
+- UAE-wide off-plan by type: [Apartment](https://www.apilproperties.com/uae/offplan/apartment) · [Penthouse](https://www.apilproperties.com/uae/offplan/penthouse) · [Townhouse](https://www.apilproperties.com/uae/offplan/townhouse) · [Villa](https://www.apilproperties.com/uae/offplan/villa) · [Mansions](https://www.apilproperties.com/uae/offplan/mansions)
+
+## Dubai
+
+- [Dubai Hub](https://www.apilproperties.com/uae/dubai)
+- [Dubai Properties for Sale](https://www.apilproperties.com/uae/dubai/sale)
+- [Dubai Resale Properties](https://www.apilproperties.com/uae/dubai/resale)
+- [Dubai Off-Plan Properties](https://www.apilproperties.com/uae/dubai/offplan)
+- Dubai sale by type: [Apartment](https://www.apilproperties.com/uae/dubai/sale/apartment) · [Duplex](https://www.apilproperties.com/uae/dubai/sale/duplex) · [Penthouse](https://www.apilproperties.com/uae/dubai/sale/penthouse) · [Townhouse](https://www.apilproperties.com/uae/dubai/sale/townhouse) · [Villa](https://www.apilproperties.com/uae/dubai/sale/villa) · [Mansions](https://www.apilproperties.com/uae/dubai/sale/mansions) · [Hotel Apartment](https://www.apilproperties.com/uae/dubai/sale/hotel-apartment) · [Land](https://www.apilproperties.com/uae/dubai/sale/land) · [Triplex](https://www.apilproperties.com/uae/dubai/sale/triplex) · [Office](https://www.apilproperties.com/uae/dubai/sale/office)
+- Dubai resale by type: [Apartment](https://www.apilproperties.com/uae/dubai/resale/apartment) · [Penthouse](https://www.apilproperties.com/uae/dubai/resale/penthouse) · [Townhouse](https://www.apilproperties.com/uae/dubai/resale/townhouse) · [Villa](https://www.apilproperties.com/uae/dubai/resale/villa) · [Mansions](https://www.apilproperties.com/uae/dubai/resale/mansions)
+- Dubai off-plan by type: [Apartment](https://www.apilproperties.com/uae/dubai/offplan/apartment) · [Penthouse](https://www.apilproperties.com/uae/dubai/offplan/penthouse) · [Townhouse](https://www.apilproperties.com/uae/dubai/offplan/townhouse) · [Villa](https://www.apilproperties.com/uae/dubai/offplan/villa) · [Mansions](https://www.apilproperties.com/uae/dubai/offplan/mansions)
+
+## Abu Dhabi
+
+- [Abu Dhabi Hub](https://www.apilproperties.com/uae/abu-dhabi)
+- [Abu Dhabi Properties for Sale](https://www.apilproperties.com/uae/abu-dhabi/sale)
+- [Abu Dhabi Resale Properties](https://www.apilproperties.com/uae/abu-dhabi/resale)
+- [Abu Dhabi Off-Plan Properties](https://www.apilproperties.com/uae/abu-dhabi/offplan)
+- Abu Dhabi sale by type: [Apartment](https://www.apilproperties.com/uae/abu-dhabi/sale/apartment) · [Duplex](https://www.apilproperties.com/uae/abu-dhabi/sale/duplex) · [Penthouse](https://www.apilproperties.com/uae/abu-dhabi/sale/penthouse) · [Townhouse](https://www.apilproperties.com/uae/abu-dhabi/sale/townhouse) · [Villa](https://www.apilproperties.com/uae/abu-dhabi/sale/villa) · [Mansions](https://www.apilproperties.com/uae/abu-dhabi/sale/mansions)
+- Abu Dhabi resale by type: [Apartment](https://www.apilproperties.com/uae/abu-dhabi/resale/apartment) · [Penthouse](https://www.apilproperties.com/uae/abu-dhabi/resale/penthouse) · [Townhouse](https://www.apilproperties.com/uae/abu-dhabi/resale/townhouse) · [Villa](https://www.apilproperties.com/uae/abu-dhabi/resale/villa) · [Mansions](https://www.apilproperties.com/uae/abu-dhabi/resale/mansions)
+- Abu Dhabi off-plan by type: [Apartment](https://www.apilproperties.com/uae/abu-dhabi/offplan/apartment) · [Penthouse](https://www.apilproperties.com/uae/abu-dhabi/offplan/penthouse) · [Townhouse](https://www.apilproperties.com/uae/abu-dhabi/offplan/townhouse) · [Villa](https://www.apilproperties.com/uae/abu-dhabi/offplan/villa) · [Mansions](https://www.apilproperties.com/uae/abu-dhabi/offplan/mansions)
+
+## Sharjah
+
+- [Sharjah Hub](https://www.apilproperties.com/uae/sharjah)
+- [Sharjah Properties for Sale](https://www.apilproperties.com/uae/sharjah/sale)
+- [Sharjah Resale Properties](https://www.apilproperties.com/uae/sharjah/resale)
+- [Sharjah Off-Plan Properties](https://www.apilproperties.com/uae/sharjah/offplan)
+- Sharjah sale by type: [Apartment](https://www.apilproperties.com/uae/sharjah/sale/apartment) · [Townhouse](https://www.apilproperties.com/uae/sharjah/sale/townhouse) · [Villa](https://www.apilproperties.com/uae/sharjah/sale/villa)
+- Sharjah resale by type: [Apartment](https://www.apilproperties.com/uae/sharjah/resale/apartment) · [Penthouse](https://www.apilproperties.com/uae/sharjah/resale/penthouse) · [Townhouse](https://www.apilproperties.com/uae/sharjah/resale/townhouse) · [Villa](https://www.apilproperties.com/uae/sharjah/resale/villa)
+- Sharjah off-plan by type: [Apartment](https://www.apilproperties.com/uae/sharjah/offplan/apartment) · [Townhouse](https://www.apilproperties.com/uae/sharjah/offplan/townhouse) · [Villa](https://www.apilproperties.com/uae/sharjah/offplan/villa)
+
+## Ras Al Khaimah
+
+- [Ras Al Khaimah Hub](https://www.apilproperties.com/uae/ras-al-khaimah)
+- [RAK Properties for Sale](https://www.apilproperties.com/uae/ras-al-khaimah/sale)
+- [RAK Off-Plan Properties](https://www.apilproperties.com/uae/ras-al-khaimah/offplan)
+- RAK sale by type: [Apartment](https://www.apilproperties.com/uae/ras-al-khaimah/sale/apartment) · [Duplex](https://www.apilproperties.com/uae/ras-al-khaimah/sale/duplex) · [Penthouse](https://www.apilproperties.com/uae/ras-al-khaimah/sale/penthouse) · [Townhouse](https://www.apilproperties.com/uae/ras-al-khaimah/sale/townhouse) · [Villa](https://www.apilproperties.com/uae/ras-al-khaimah/sale/villa) · [Mansions](https://www.apilproperties.com/uae/ras-al-khaimah/sale/mansions) · [Triplex](https://www.apilproperties.com/uae/ras-al-khaimah/sale/triplex)
+- RAK off-plan by type: [Apartment](https://www.apilproperties.com/uae/ras-al-khaimah/offplan/apartment) · [Townhouse](https://www.apilproperties.com/uae/ras-al-khaimah/offplan/townhouse) · [Villa](https://www.apilproperties.com/uae/ras-al-khaimah/offplan/villa)
+
+## Umm Al Quwain
+
+- [Umm Al Quwain Hub](https://www.apilproperties.com/uae/umm-al-quwain)
+- [UAQ Properties for Sale](https://www.apilproperties.com/uae/umm-al-quwain/sale)
+- [UAQ Off-Plan Properties](https://www.apilproperties.com/uae/umm-al-quwain/offplan)
+- UAQ sale by type: [Apartment](https://www.apilproperties.com/uae/umm-al-quwain/sale/apartment) · [Penthouse](https://www.apilproperties.com/uae/umm-al-quwain/sale/penthouse) · [Villa](https://www.apilproperties.com/uae/umm-al-quwain/sale/villa)
+- UAQ off-plan by type: [Apartment](https://www.apilproperties.com/uae/umm-al-quwain/offplan/apartment) · [Penthouse](https://www.apilproperties.com/uae/umm-al-quwain/offplan/penthouse) · [Townhouse](https://www.apilproperties.com/uae/umm-al-quwain/offplan/townhouse) · [Villa](https://www.apilproperties.com/uae/umm-al-quwain/offplan/villa)
+
+## Communities (by emirate, with sale/resale/off-plan and type/bedroom filters)
+
+Each community page has its own sale/resale/off-plan sub-pages, further filtered by property type (e.g. `/sale/apartment`) and sometimes bedroom count. Community directories and top examples:
+
+- [Dubai Communities Directory](https://www.apilproperties.com/uae/dubai/communities): includes Downtown Dubai, Dubai Marina, Palm Jumeirah, Palm Jebel Ali, Business Bay, Dubai Hills Estate, JVC, Dubai Creek Harbour, Arabian Ranches, Damac Hills, Damac Hills 2, Damac Lagoons, Emirates Hills, Dubai South, Tilal Al Ghaf, Al Furjan, Sobha Hartland, Sobha Hartland 2, DIFC, Dubai Island, Arjan, Dubai Motor City, JLT, Damac Riverside, Meydan, City Walk, Expo City, Sheikh Zayed Road, Mohammed Bin Rashid City, and many more — e.g. [Downtown Dubai](https://www.apilproperties.com/uae/dubai/communities/downtown-dubai), [Dubai Marina](https://www.apilproperties.com/uae/dubai/communities/dubai-marina), [Palm Jumeirah](https://www.apilproperties.com/uae/dubai/communities/palm-jumeirah), [Business Bay](https://www.apilproperties.com/uae/dubai/communities/business-bay), [Dubai Hills Estate](https://www.apilproperties.com/uae/dubai/communities/dubai-hills-estate), [JVC](https://www.apilproperties.com/uae/dubai/communities/jumeirah-village-circle)
+- [Abu Dhabi Communities Directory](https://www.apilproperties.com/uae/abu-dhabi/communities): includes [Yas Island](https://www.apilproperties.com/uae/abu-dhabi/communities/yas-island), [Saadiyat Island](https://www.apilproperties.com/uae/abu-dhabi/communities/saadiyat-island), [Al Reem Island](https://www.apilproperties.com/uae/abu-dhabi/communities/al-reem-island), Arabian Hills Estate, Al Raha, Al Jubail Island, Hudayriyat Island
+- [Sharjah Communities Directory](https://www.apilproperties.com/uae/sharjah/communities): includes [Masaar](https://www.apilproperties.com/uae/sharjah/communities/masaar), Khalid Bin Sultan City
+- [Ras Al Khaimah Communities Directory](https://www.apilproperties.com/uae/ras-al-khaimah/communities): includes [Al Marjan Island](https://www.apilproperties.com/uae/ras-al-khaimah/communities/al-marjan-island), Hayat Island, Mina Al Arab, Al Hamra
+- [Umm Al Quwain Communities Directory](https://www.apilproperties.com/uae/umm-al-quwain/communities): includes Siniya Island
+
+> Note: Given the very large number of communities (60+) each with sale/resale/off-plan × property-type sub-pages, this list shows the directory pages and top communities rather than every combination.
+
+## Explore Communities by Property Type & Bedroom Count
+
+Pattern: `/uae/communities/{community}/{type}/{bedroom-count}` — hundreds of combinations exist. Representative examples:
+
+- [Dubai Marina Apartments, 2-Bedroom](https://www.apilproperties.com/uae/dubai/communities/dubai-marina/sale/apartment/2-bedroom)
+- [Downtown Dubai equivalents via Palm Jumeirah 1-Bedroom Apartments](https://www.apilproperties.com/uae/dubai/communities/palm-jumeirah/sale/apartment/1-bedroom)
+- [Dubai Hills Estate Villas, 5-Bedroom](https://www.apilproperties.com/uae/dubai/communities/dubai-hills-estate/sale/villa/5-bedroom)
+- [Damac Islands Villas, 7-Bedroom](https://www.apilproperties.com/uae/dubai/communities/damac-islands/sale/villa/7-bedroom)
+- [Emirates Hills Villas, 10-Bedroom](https://www.apilproperties.com/uae/dubai/communities/emirates-hills/sale/villa/10-bedroom)
+- [Jumeirah Village Circle Apartments, Studio](https://www.apilproperties.com/uae/dubai/communities/jumeirah-village-circle/sale/apartment/studio-bedroom)
+
+> Note: This is a representative sample; the site has this filter combination for dozens of communities across all property types and bedroom counts.
+
+## Off-Plan Projects
+
+- [Projects Overview](https://www.apilproperties.com/projects): Full list of off-plan developments
+  [Podium Villas](https://www.apilproperties.com/projects/podium-villas)
+- Other notable projects: [Aldar Studio City](https://www.apilproperties.com/projects/aldar-studio-city), [Tilal Islands Mansion](https://www.apilproperties.com/projects/tilal-islands-mansion), [Binghatti Starfall](https://www.apilproperties.com/projects/binghatti-starfall), [Sobha City Al Bahiya](https://www.apilproperties.com/projects/sobha-city-al-bahiya), [Masaar 3 Sedra](https://www.apilproperties.com/projects/masaar-3-sedra), [Palm Jebel Ali Residences](https://www.apilproperties.com/projects/palm-jebel-ali-residences), [Burj Binghatti Jacob & Co](https://www.apilproperties.com/property-detail/burj-binghatti-jacob-and-co-residences-6-bedroom-sky-villa) (via property-detail), [The Wilds Residences](https://www.apilproperties.com/projects/the-wilds-residences), [Manchester City Yas Residences](https://www.apilproperties.com/projects/manchester-city-yas-residences)
+
+> Note: The site lists 150+ off-plan projects, each with its own `/master-plan` and `/payment-plan` pages; only a sample is shown here.
+
+## Explore Developers
+
+- [Developer Directory](https://www.apilproperties.com/uae/developers)
+- Major developers: [Emaar Properties](https://www.apilproperties.com/uae/developers/emaar-properties), [Damac Properties](https://www.apilproperties.com/uae/developers/damac-properties), [Sobha Realty](https://www.apilproperties.com/uae/developers/sobha-realty), [Binghatti Developers](https://www.apilproperties.com/uae/developers/binghatti-developers), [Nakheel Properties](https://www.apilproperties.com/uae/developers/nakheel-properties), [Aldar Properties](https://www.apilproperties.com/uae/developers/aldar-properties), [Meraas Properties](https://www.apilproperties.com/uae/developers/meraas-properties), [Azizi Developments](https://www.apilproperties.com/uae/developers/azizi-developments), [Samana Developers](https://www.apilproperties.com/uae/developers/samana-developers), [Ellington Properties](https://www.apilproperties.com/uae/developers/ellington-properties), [Danube](https://www.apilproperties.com/uae/developers/danube), [Select Group](https://www.apilproperties.com/uae/developers/select-group), [Arada](https://www.apilproperties.com/uae/developers/arada), [Omniyat Properties](https://www.apilproperties.com/uae/developers/omniyat-properties), [Dar Global](https://www.apilproperties.com/uae/developers/dar-global), [Meydan Group](https://www.apilproperties.com/uae/developers/meydan-group), [Majid Al Futtaim](https://www.apilproperties.com/uae/developers/majid-al-futtaim), [Wasl Properties](https://www.apilproperties.com/uae/developers/wasl-properties), [Modon Properties](https://www.apilproperties.com/uae/developers/modon-properties)
+
+> Note: 40+ developers are listed in the directory; only the most prominent are shown here.
+
+## Property Listings (individual units)
+
+Pattern: `/property-detail/{project-name-bedroom-type}` — thousands of individual unit listings exist across all projects. Representative examples:
+
+- [The Residences DIFC Zabeel District](https://www.apilproperties.com/property-detail/the-residences-difc-zabeel-district)
+- [Burj Azizi 1-Bedroom Apartment](https://www.apilproperties.com/property-detail/burj-azizi-1-bedroom-apartment)
+- [Damac Islands 7-Bedroom Villa](https://www.apilproperties.com/property-detail/damac-islands-7-bedroom-villa-type-v75)
+- [Bugatti Residences by Binghatti 5-Bedroom Penthouse](https://www.apilproperties.com/property-detail/bugatti-residences-by-binghatti-5-bedroom-penthouse)
+- [Opus by Zaha Hadid 4-Bedroom Penthouse](https://www.apilproperties.com/property-detail/opus-by-zaha-hadid-4-bedroom-penthouse)
+
+> Note: This is an enormous, constantly-updated category; only a tiny sample is shown here.
+
+## Services
+
+- [UAE Property Management Services](https://www.apilproperties.com/uae/services/best-property-management-in-uae)
+- [Investment Advisory Services](https://www.apilproperties.com/uae/services/best-investment-advisory-services-in-uae)
+- [Golden Visa Services](https://www.apilproperties.com/uae/services/best-golden-visa-services-in-uae)
+- [Mortgage Services](https://www.apilproperties.com/uae/services/best-property-mortgage-services-in-uae)
+- [Property Handover Services](https://www.apilproperties.com/uae/services/best-property-handover-services-in-uae)
+- [Tenant Management & Screening](https://www.apilproperties.com/uae/services/best-tenant-management-and-screening-services-in-uae)
+- [Dubai Properties Asset Management](https://www.apilproperties.com/uae/services/dubai-properties-asset-management)
+- [Dubai Services Hub](https://www.apilproperties.com/uae/dubai/services)
+- Dubai-specific services: [Property Asset Management](https://www.apilproperties.com/uae/dubai/services/best-property-asset-management-services-in-dubai), [Tenant Management & Screening](https://www.apilproperties.com/uae/dubai/services/best-tenant-management-and-screening-services-in-dubai), [Property Management](https://www.apilproperties.com/uae/dubai/services/top-property-management-service-in-dubai), [Handover Services](https://www.apilproperties.com/uae/dubai/services/top-property-handover-services-in-dubai), [Investment Advisory](https://www.apilproperties.com/uae/dubai/services/best-investment-advisory-services-in-dubai), [Mortgage Services](https://www.apilproperties.com/uae/dubai/services/best-property-mortgage-services-in-dubai), [Golden Visa Services](https://www.apilproperties.com/uae/dubai/services/best-golden-visa-services-in-dubai)
+
+## Videos
+
+- [UAE Videos Hub](https://www.apilproperties.com/uae/videos): categories — [Lifestyle](https://www.apilproperties.com/uae/videos/lifestyle), [Updates](https://www.apilproperties.com/uae/videos/updates), [Insights](https://www.apilproperties.com/uae/videos/insights), [AI Real Estate](https://www.apilproperties.com/uae/videos/ai-real-estate), [Comparison](https://www.apilproperties.com/uae/videos/comparison), [Communities](https://www.apilproperties.com/uae/videos/communities)
+- [Dubai Videos Hub](https://www.apilproperties.com/uae/dubai/videos): categories — [Projects](https://www.apilproperties.com/uae/dubai/videos/projects), [Insights](https://www.apilproperties.com/uae/dubai/videos/insights), [Properties](https://www.apilproperties.com/uae/dubai/videos/properties), [Communities](https://www.apilproperties.com/uae/dubai/videos/communities), [Lifestyle](https://www.apilproperties.com/uae/dubai/videos/lifestyle), [Cities](https://www.apilproperties.com/uae/dubai/videos/cities), [AI Real Estate](https://www.apilproperties.com/uae/dubai/videos/ai-real-estate), [Updates](https://www.apilproperties.com/uae/dubai/videos/updates), [Comparison](https://www.apilproperties.com/uae/dubai/videos/comparison)
+- [Abu Dhabi Videos Hub](https://www.apilproperties.com/uae/abu-dhabi/videos) → [Cities: Abu Dhabi](https://www.apilproperties.com/uae/abu-dhabi/videos/cities/abu-dhabi)
+- [Sharjah Videos Hub](https://www.apilproperties.com/uae/sharjah/videos) → [Cities: Sharjah](https://www.apilproperties.com/uae/sharjah/videos/cities/sharjah), [Properties](https://www.apilproperties.com/uae/sharjah/videos/properties)
+- [Ras Al Khaimah Videos Hub](https://www.apilproperties.com/uae/ras-al-khaimah/videos) → [Cities: RAK](https://www.apilproperties.com/uae/ras-al-khaimah/videos/cities/ras-al-khaimah)
+- [Umm Al Quwain Videos Hub](https://www.apilproperties.com/uae/umm-al-quwain/videos) → [Cities: UAQ](https://www.apilproperties.com/uae/umm-al-quwain/videos/cities/umm-al-quwain)
+
+> Note: Each category hub contains many individual video pages (e.g. specific project or community videos); only the category structure is shown here.
+
+## Guides & Insights (Blog)
+
+- [Blog Home](https://www.apilproperties.com/uae/blog): Full list of guides and market insights (400+ articles)
+- [Buying Property in Dubai: The Complete Guide](https://www.apilproperties.com/uae/blog/buying-property-in-dubai-the-complete-guide)
+- [Can Foreigners Buy Property in Dubai?](https://www.apilproperties.com/uae/blog/can-foreigners-buy-property-in-dubai)
+- [Dubai Golden Visa for Property Investors](https://www.apilproperties.com/uae/blog/golden-visa-uae)
+- [Off-Plan vs Ready Properties in Dubai](https://www.apilproperties.com/uae/blog/ready-vs-off-plan-properties-dubai)
+- [Best Areas to Invest in Dubai Real Estate](https://www.apilproperties.com/uae/blog/top-areas-in-dubai-for-investment)
+- [Dubai Property Market Trends](https://www.apilproperties.com/uae/blog/dubai-real-estate-market-trends-and-insights)
+- [Off-Plan Mortgage in Dubai](https://www.apilproperties.com/uae/blog/off-plan-mortgage-dubai)
+- [How to Sell Property in Dubai](https://www.apilproperties.com/uae/blog/how-to-sell-property-in-dubai)
+- [Property Investment in Dubai for Foreigners](https://www.apilproperties.com/uae/blog/property-investment-in-dubai-for-foreigners)
+- [Top Property Developers in Dubai](https://www.apilproperties.com/uae/blog/top-property-developers-in-dubai)
+- [Freehold vs Leasehold Areas in Dubai](https://www.apilproperties.com/uae/blog/dubai-freehold-vs-leasehold-areas)
+- [Can Foreigners Buy Property in Abu Dhabi?](https://www.apilproperties.com/uae/blog/can-foreigners-buy-property-in-abu-dhabi)
+- [Dubai Property Market Forecast](https://www.apilproperties.com/uae/blog/dubai-property-market-forecast)
+- [Best Real Estate Agency in Dubai](https://www.apilproperties.com/uae/blog/best-real-estate-agency-in-dubai)
+- [Dubai Real Estate Transactions Jump 31% in Q1 2026](https://www.apilproperties.com/uae/blog/dubai-real-estate-transactions-jump-31-in-q1-2026)
+- [Dubai Real Estate Hits Record $387B Quarterly Sales](https://www.apilproperties.com/uae/blog/dubai-real-estate-hits-record-387b-in-quarterly-sales)
+- [Iran-US Ceasefire Impact on Dubai Real Estate](https://www.apilproperties.com/uae/blog/iran-us-ceasefire-impact-dubai-real-estate)
+
+> Note: The blog covers 400+ articles across buying guides, market trends, community deep-dives, developer profiles, expat/investor guides, and lifestyle topics; only a representative sample is shown here.
+
+## Frequently Asked Questions
+
+- [UAE FAQs Hub](https://www.apilproperties.com/uae/questions)
+- [UAE Property Buying FAQs](https://www.apilproperties.com/uae/questions/buying)
+- [Dubai FAQs Hub](https://www.apilproperties.com/uae/dubai/questions)
+- [Dubai Communities FAQs](https://www.apilproperties.com/uae/dubai/questions/communities)
+- [Dubai Legal & Broker FAQs](https://www.apilproperties.com/uae/dubai/questions/legal)
+- [Dubai Off-Plan FAQs](https://www.apilproperties.com/uae/dubai/questions/offplan)
+- [Dubai Developer FAQs](https://www.apilproperties.com/uae/dubai/questions/developers)
+- [Dubai Review FAQs](https://www.apilproperties.com/uae/dubai/questions/review)
+- [Abu Dhabi FAQs Hub](https://www.apilproperties.com/uae/abu-dhabi/questions)
+- [Abu Dhabi Buying FAQs](https://www.apilproperties.com/uae/abu-dhabi/questions/buying)
+- [Sharjah FAQs Hub](https://www.apilproperties.com/uae/sharjah/questions)
+- [Sharjah Buying FAQs](https://www.apilproperties.com/uae/sharjah/questions/buying)
+- [Sharjah Legal FAQs](https://www.apilproperties.com/uae/sharjah/questions/legal)
+- [Sharjah Fees FAQs](https://www.apilproperties.com/uae/sharjah/questions/fees)
+- [Ras Al Khaimah FAQs Hub](https://www.apilproperties.com/uae/ras-al-khaimah/questions)
+- [Ras Al Khaimah Buying FAQs](https://www.apilproperties.com/uae/ras-al-khaimah/questions/buying)
+- [Umm Al Quwain FAQs Hub](https://www.apilproperties.com/uae/umm-al-quwain/questions)
+- [Umm Al Quwain Buying FAQs](https://www.apilproperties.com/uae/umm-al-quwain/questions/buying)
+
+> Note: Each FAQ category hub contains dozens of individual question pages (e.g. "Can foreigners buy property in Sharjah?", "Who is the owner of Sobha Realty Dubai?"); only the category structure is shown here.
