@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50">
+  <g id="Slide_Left" data-name="Slide Left" transform="translate(-1199 -764)">
+    <g id="Ellipse_338" data-name="Ellipse 338" transform="translate(1199 764)" fill="#fff" stroke="#ddd" stroke-width="1">
+      <circle cx="25" cy="25" r="25" stroke="none"/>
+      <circle cx="25" cy="25" r="24.5" fill="none"/>
+    </g>
+    <path id="Path_128" data-name="Path 128" d="M8,0a1.069,1.069,0,0,0-.792.36L.328,7.9a1.314,1.314,0,0,0,0,1.737,1.052,1.052,0,0,0,1.585,0L8,2.966,14.087,9.64a1.052,1.052,0,0,0,1.584,0,1.313,1.313,0,0,0,0-1.737L8.792.359A1.069,1.069,0,0,0,8,0Z" transform="translate(1218 797) rotate(-90)" fill="#113564"/>
+  </g>
+</svg>
