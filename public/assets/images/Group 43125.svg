@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <g id="Group_43125" data-name="Group 43125" transform="translate(-111 -3405)">
+    <circle id="Ellipse_592" data-name="Ellipse 592" cx="30" cy="30" r="30" transform="translate(111 3405)" fill="#fff3cf"/>
+    <g id="Group_43124" data-name="Group 43124" transform="translate(110 3403.983)">
+      <path id="Path_100241" data-name="Path 100241" d="M17,14.126a2.25,2.25,0,0,1-2.357,2.118H3.369A2.254,2.254,0,0,1,1,14.126a2.086,2.086,0,0,1,1.261-1.864A1.968,1.968,0,0,1,4.35,9.738,2.431,2.431,0,0,1,8.2,8.42c1.039-1.931,4.3-1.359,4.446.8,1.882-.341,3.345,1.516,2.6,2.853A2.168,2.168,0,0,1,17,14.126Z" transform="translate(0 0.773)" fill="#eeeded"/>
+      <path id="Path_100242" data-name="Path 100242" d="M1.657,42.025h.751v4.218H1.657Z" transform="translate(0.165 10.287)" fill="#a77a4e"/>
+      <path id="Path_100244" data-name="Path 100244" d="M47.791,42.025h.751v4.218h-.751Z" transform="translate(11.738 10.287)" fill="#a77a4e"/>
+      <path id="Path_100245" data-name="Path 100245" d="M49.181,40.577c0,1.656-.451,2.991-.992,2.991a.5.5,0,0,1-.361-.2,4.835,4.835,0,0,1-.647-2.8c0-1.656.451-3.009,1.008-3.009a.05.05,0,0,1,.045.018C48.76,37.639,49.181,38.974,49.181,40.577Z" transform="translate(11.819 9.449)" fill="#8ec163"/>
+      <path id="Path_100246" data-name="Path 100246" d="M48.849,40c0,1.422-.439,2.569-.965,2.569a.127.127,0,0,1-.073-.015,3.779,3.779,0,0,1-.629-2.4c0-1.422.439-2.584.98-2.584a.052.052,0,0,1,.044.015A3.725,3.725,0,0,1,48.849,40Z" transform="translate(11.819 9.949)" fill="#9ccc65"/>
+      <g id="Group_43123" data-name="Group 43123" transform="translate(1.042 16.332)">
+        <path id="Path_100247" data-name="Path 100247" d="M59.593,25.06H2.094L12.5,13.26H49.184Z" transform="translate(-0.768 -13.26)" fill="#535352"/>
+        <path id="Path_100248" data-name="Path 100248" d="M2.1,22.693H59.6v1.034H2.1Z" transform="translate(-0.767 -10.894)" fill="#676767"/>
+        <path id="Path_100249" data-name="Path 100249" d="M57.973,25.248V52.6H3.174V25.248H18.848l11.725-8.6,11.725,8.6Z" transform="translate(-0.497 -12.411)" fill="#d1d1f0"/>
+        <g id="Group_43115" data-name="Group 43115" transform="translate(2.677 4.237)">
+          <path id="Path_100250" data-name="Path 100250" d="M57.973,25.248V26.5H41.885L30.573,18.2,19.261,26.5H3.174v-1.25H18.848l11.725-8.6,11.725,8.6Z" transform="translate(-3.174 -16.648)" fill="#cdcccc"/>
+        </g>
+        <path id="Path_100251" data-name="Path 100251" d="M3.176,44.265h54.8v1.408H3.176Z" transform="translate(-0.496 -5.483)" fill="#cdcccc"/>
+        <path id="Path_100252" data-name="Path 100252" d="M22.941,37.458h5.422v9.919H22.941Z" transform="translate(4.462 -7.19)" fill="#f3f3ff"/>
+        <path id="Path_100253" data-name="Path 100253" d="M4.943,25.43H7.437v2.576H4.943Z" transform="translate(-0.053 -10.208)" fill="#4a8bc9"/>
+        <path id="Path_100254" data-name="Path 100254" d="M7.523,28.091H4.886V25.373H7.523Zm-2.495-.142H7.381V25.515H5.028Z" transform="translate(-0.067 -10.222)" fill="#fff"/>
+        <path id="Path_100255" data-name="Path 100255" d="M6.937,25.43H9.431v2.576H6.937Z" transform="translate(0.447 -10.208)" fill="#4a8bc9"/>
+        <path id="Path_100256" data-name="Path 100256" d="M9.518,28.091H6.881V25.373H9.518Zm-2.495-.142H9.375V25.515H7.023Z" transform="translate(0.433 -10.222)" fill="#fff"/>
+        <path id="Path_100257" data-name="Path 100257" d="M4.943,27.489H7.437v2.576H4.943Z" transform="translate(-0.053 -9.691)" fill="#4a8bc9"/>
+        <path id="Path_100258" data-name="Path 100258" d="M7.523,30.15H4.886V27.432H7.523Zm-2.495-.142H7.381V27.574H5.028Z" transform="translate(-0.067 -9.705)" fill="#fff"/>
+        <path id="Path_100259" data-name="Path 100259" d="M6.937,27.489H9.431v2.576H6.937Z" transform="translate(0.447 -9.691)" fill="#4a8bc9"/>
+        <path id="Path_100260" data-name="Path 100260" d="M9.518,30.15H6.881V27.432H9.518Zm-2.495-.142H9.375V27.574H7.023Z" transform="translate(0.433 -9.705)" fill="#fff"/>
+        <path id="Path_100261" data-name="Path 100261" d="M4.943,29.549H7.437v2.576H4.943Z" transform="translate(-0.053 -9.174)" fill="#4a8bc9"/>
+        <path id="Path_100262" data-name="Path 100262" d="M7.523,32.21H4.886V29.492H7.523Zm-2.495-.142H7.381V29.634H5.028Z" transform="translate(-0.067 -9.189)" fill="#fff"/>
+        <path id="Path_100263" data-name="Path 100263" d="M6.937,29.549H9.431v2.576H6.937Z" transform="translate(0.447 -9.174)" fill="#4a8bc9"/>
+        <path id="Path_100264" data-name="Path 100264" d="M9.518,32.21H6.881V29.492H9.518Zm-2.495-.142H9.375V29.634H7.023Z" transform="translate(0.433 -9.189)" fill="#fff"/>
+        <path id="Path_100265" data-name="Path 100265" d="M11.572,25.43h2.494v2.576H11.572Z" transform="translate(1.61 -10.208)" fill="#4a8bc9"/>
+        <path id="Path_100266" data-name="Path 100266" d="M14.152,28.091H11.515V25.373h2.637Zm-2.495-.142H14.01V25.515H11.657Z" transform="translate(1.595 -10.222)" fill="#fff"/>
+        <path id="Path_100267" data-name="Path 100267" d="M13.566,25.43H16.06v2.576H13.566Z" transform="translate(2.11 -10.208)" fill="#4a8bc9"/>
+        <path id="Path_100268" data-name="Path 100268" d="M16.146,28.091H13.509V25.373h2.637Zm-2.495-.142H16V25.515H13.652Z" transform="translate(2.096 -10.222)" fill="#fff"/>
+        <path id="Path_100269" data-name="Path 100269" d="M11.572,27.489h2.494v2.576H11.572Z" transform="translate(1.61 -9.691)" fill="#4a8bc9"/>
+        <path id="Path_100270" data-name="Path 100270" d="M14.152,30.15H11.515V27.432h2.637Zm-2.495-.142H14.01V27.574H11.657Z" transform="translate(1.595 -9.705)" fill="#fff"/>
+        <path id="Path_100271" data-name="Path 100271" d="M13.566,27.489H16.06v2.576H13.566Z" transform="translate(2.11 -9.691)" fill="#4a8bc9"/>
+        <path id="Path_100272" data-name="Path 100272" d="M16.146,30.15H13.509V27.432h2.637Zm-2.495-.142H16V27.574H13.652Z" transform="translate(2.096 -9.705)" fill="#fff"/>
+        <path id="Path_100273" data-name="Path 100273" d="M11.572,29.549h2.494v2.576H11.572Z" transform="translate(1.61 -9.174)" fill="#4a8bc9"/>
+        <path id="Path_100274" data-name="Path 100274" d="M14.152,32.21H11.515V29.492h2.637Zm-2.495-.142H14.01V29.634H11.657Z" transform="translate(1.595 -9.189)" fill="#fff"/>
+        <path id="Path_100275" data-name="Path 100275" d="M13.566,29.549H16.06v2.576H13.566Z" transform="translate(2.11 -9.174)" fill="#4a8bc9"/>
+        <path id="Path_100276" data-name="Path 100276" d="M16.146,32.21H13.509V29.492h2.637Zm-2.495-.142H16V29.634H13.652Z" transform="translate(2.096 -9.189)" fill="#fff"/>
+        <path id="Path_100277" data-name="Path 100277" d="M34.6,25.43h2.494v2.576H34.6Z" transform="translate(7.387 -10.208)" fill="#4a8bc9"/>
+        <path id="Path_100278" data-name="Path 100278" d="M37.18,28.091H34.543V25.373H37.18Zm-2.495-.142h2.352V25.515H34.685Z" transform="translate(7.372 -10.222)" fill="#fff"/>
+        <path id="Path_100279" data-name="Path 100279" d="M36.594,25.43h2.494v2.576H36.594Z" transform="translate(7.887 -10.208)" fill="#4a8bc9"/>
+        <path id="Path_100280" data-name="Path 100280" d="M39.174,28.091H36.537V25.373h2.637Zm-2.495-.142h2.352V25.515H36.679Z" transform="translate(7.872 -10.222)" fill="#fff"/>
+        <path id="Path_100281" data-name="Path 100281" d="M34.6,27.489h2.494v2.576H34.6Z" transform="translate(7.387 -9.691)" fill="#4a8bc9"/>
+        <path id="Path_100282" data-name="Path 100282" d="M37.18,30.15H34.543V27.432H37.18Zm-2.495-.142h2.352V27.574H34.685Z" transform="translate(7.372 -9.705)" fill="#fff"/>
+        <path id="Path_100283" data-name="Path 100283" d="M36.594,27.489h2.494v2.576H36.594Z" transform="translate(7.887 -9.691)" fill="#4a8bc9"/>
+        <path id="Path_100284" data-name="Path 100284" d="M39.174,30.15H36.537V27.432h2.637Zm-2.495-.142h2.352V27.574H36.679Z" transform="translate(7.872 -9.705)" fill="#fff"/>
+        <path id="Path_100285" data-name="Path 100285" d="M34.6,29.549h2.494v2.576H34.6Z" transform="translate(7.387 -9.174)" fill="#4a8bc9"/>
+        <path id="Path_100286" data-name="Path 100286" d="M37.18,32.21H34.543V29.492H37.18Zm-2.495-.142h2.352V29.634H34.685Z" transform="translate(7.372 -9.189)" fill="#fff"/>
+        <path id="Path_100287" data-name="Path 100287" d="M36.594,29.549h2.494v2.576H36.594Z" transform="translate(7.887 -9.174)" fill="#4a8bc9"/>
+        <path id="Path_100288" data-name="Path 100288" d="M39.174,32.21H36.537V29.492h2.637Zm-2.495-.142h2.352V29.634H36.679Z" transform="translate(7.872 -9.189)" fill="#fff"/>
+        <path id="Path_100289" data-name="Path 100289" d="M41.228,25.43h2.494v2.576H41.228Z" transform="translate(9.049 -10.208)" fill="#4a8bc9"/>
+        <path id="Path_100290" data-name="Path 100290" d="M43.809,28.091H41.172V25.373h2.637Zm-2.495-.142h2.352V25.515H41.314Z" transform="translate(9.035 -10.222)" fill="#fff"/>
+        <path id="Path_100291" data-name="Path 100291" d="M43.223,25.43h2.494v2.576H43.223Z" transform="translate(9.55 -10.208)" fill="#4a8bc9"/>
+        <path id="Path_100292" data-name="Path 100292" d="M45.8,28.091H43.166V25.373H45.8Zm-2.495-.142h2.352V25.515H43.308Z" transform="translate(9.535 -10.222)" fill="#fff"/>
+        <path id="Path_100293" data-name="Path 100293" d="M41.228,27.489h2.494v2.576H41.228Z" transform="translate(9.049 -9.691)" fill="#4a8bc9"/>
+        <path id="Path_100294" data-name="Path 100294" d="M43.809,30.15H41.172V27.432h2.637Zm-2.495-.142h2.352V27.574H41.314Z" transform="translate(9.035 -9.705)" fill="#fff"/>
+        <path id="Path_100295" data-name="Path 100295" d="M43.223,27.489h2.494v2.576H43.223Z" transform="translate(9.55 -9.691)" fill="#4a8bc9"/>
+        <path id="Path_100296" data-name="Path 100296" d="M45.8,30.15H43.166V27.432H45.8Zm-2.495-.142h2.352V27.574H43.308Z" transform="translate(9.535 -9.705)" fill="#fff"/>
+        <path id="Path_100297" data-name="Path 100297" d="M41.228,29.549h2.494v2.576H41.228Z" transform="translate(9.049 -9.174)" fill="#4a8bc9"/>
+        <path id="Path_100298" data-name="Path 100298" d="M43.809,32.21H41.172V29.492h2.637Zm-2.495-.142h2.352V29.634H41.314Z" transform="translate(9.035 -9.189)" fill="#fff"/>
+        <path id="Path_100299" data-name="Path 100299" d="M43.223,29.549h2.494v2.576H43.223Z" transform="translate(9.55 -9.174)" fill="#4a8bc9"/>
+        <path id="Path_100300" data-name="Path 100300" d="M45.8,32.21H43.166V29.492H45.8Zm-2.495-.142h2.352V29.634H43.308Z" transform="translate(9.535 -9.189)" fill="#fff"/>
+        <g id="Group_43116" data-name="Group 43116" transform="translate(26.187 10.866)">
+          <path id="Path_100301" data-name="Path 100301" d="M22.055,22.033h3.784v3.908H22.055Z" transform="translate(-21.947 -21.925)" fill="#4a8bc9"/>
+          <path id="Path_100302" data-name="Path 100302" d="M25.969,26.07h-4V21.947h4Zm-3.784-.216h3.568V22.163H22.185Z" transform="translate(-21.969 -21.947)" fill="#fff"/>
+        </g>
+        <g id="Group_43117" data-name="Group 43117" transform="translate(29.971 10.866)">
+          <path id="Path_100303" data-name="Path 100303" d="M25.08,22.033h3.784v3.908H25.08Z" transform="translate(-24.973 -21.925)" fill="#4a8bc9"/>
+          <path id="Path_100304" data-name="Path 100304" d="M28.994,26.07h-4V21.947h4Zm-3.784-.216h3.568V22.163H25.21Z" transform="translate(-24.994 -21.947)" fill="#fff"/>
+        </g>
+        <g id="Group_43118" data-name="Group 43118" transform="translate(26.187 14.773)">
+          <path id="Path_100305" data-name="Path 100305" d="M22.055,25.157h3.784v3.908H22.055Z" transform="translate(-21.947 -25.049)" fill="#4a8bc9"/>
+          <path id="Path_100306" data-name="Path 100306" d="M25.969,29.194h-4V25.071h4Zm-3.784-.216h3.568V25.286H22.185Z" transform="translate(-21.969 -25.071)" fill="#fff"/>
+        </g>
+        <g id="Group_43119" data-name="Group 43119" transform="translate(29.971 14.773)">
+          <path id="Path_100307" data-name="Path 100307" d="M25.08,25.157h3.784v3.908H25.08Z" transform="translate(-24.973 -25.049)" fill="#4a8bc9"/>
+          <path id="Path_100308" data-name="Path 100308" d="M28.994,29.194h-4V25.071h4Zm-3.784-.216h3.568V25.286H25.21Z" transform="translate(-24.994 -25.071)" fill="#fff"/>
+        </g>
+        <g id="Group_43120" data-name="Group 43120" transform="translate(26.187 18.68)">
+          <path id="Path_100309" data-name="Path 100309" d="M22.055,28.281h3.784v3.908H22.055Z" transform="translate(-21.947 -28.173)" fill="#4a8bc9"/>
+          <path id="Path_100310" data-name="Path 100310" d="M25.969,32.317h-4V28.194h4ZM22.185,32.1h3.568V28.41H22.185Z" transform="translate(-21.969 -28.194)" fill="#fff"/>
+        </g>
+        <g id="Group_43121" data-name="Group 43121" transform="translate(29.971 18.68)">
+          <path id="Path_100311" data-name="Path 100311" d="M25.08,28.281h3.784v3.908H25.08Z" transform="translate(-24.973 -28.173)" fill="#4a8bc9"/>
+          <path id="Path_100312" data-name="Path 100312" d="M28.994,32.317h-4V28.194h4ZM25.21,32.1h3.568V28.41H25.21Z" transform="translate(-24.994 -28.194)" fill="#fff"/>
+        </g>
+        <path id="Path_100313" data-name="Path 100313" d="M41.169,31.55h5.14v.564h-5.14Z" transform="translate(9.034 -8.672)" fill="#676767"/>
+        <path id="Path_100314" data-name="Path 100314" d="M34.54,31.55h5.14v.564H34.54Z" transform="translate(7.371 -8.672)" fill="#676767"/>
+        <path id="Path_100315" data-name="Path 100315" d="M21.964,31.317h7.8v.856h-7.8Z" transform="translate(4.217 -8.731)" fill="#676767"/>
+        <path id="Path_100316" data-name="Path 100316" d="M11.512,31.55h5.14v.564h-5.14Z" transform="translate(1.595 -8.672)" fill="#676767"/>
+        <path id="Path_100317" data-name="Path 100317" d="M4.823,31.55h5.14v.564H4.823Z" transform="translate(-0.083 -8.672)" fill="#676767"/>
+        <path id="Path_100318" data-name="Path 100318" d="M4.943,36.428H7.437V39H4.943Z" transform="translate(-0.053 -7.449)" fill="#4a8bc9"/>
+        <path id="Path_100319" data-name="Path 100319" d="M7.523,39.089H4.886V36.371H7.523Zm-2.495-.142H7.381V36.513H5.028Z" transform="translate(-0.067 -7.463)" fill="#fff"/>
+        <path id="Path_100320" data-name="Path 100320" d="M6.937,36.428H9.431V39H6.937Z" transform="translate(0.447 -7.449)" fill="#4a8bc9"/>
+        <path id="Path_100321" data-name="Path 100321" d="M9.518,39.089H6.881V36.371H9.518Zm-2.495-.142H9.375V36.513H7.023Z" transform="translate(0.433 -7.463)" fill="#fff"/>
+        <path id="Path_100322" data-name="Path 100322" d="M4.943,38.487H7.437v2.576H4.943Z" transform="translate(-0.053 -6.932)" fill="#4a8bc9"/>
+        <path id="Path_100323" data-name="Path 100323" d="M7.523,41.149H4.886V38.43H7.523Zm-2.495-.142H7.381V38.573H5.028Z" transform="translate(-0.067 -6.946)" fill="#fff"/>
+        <path id="Path_100324" data-name="Path 100324" d="M6.937,38.487H9.431v2.576H6.937Z" transform="translate(0.447 -6.932)" fill="#4a8bc9"/>
+        <path id="Path_100325" data-name="Path 100325" d="M9.518,41.149H6.881V38.43H9.518Zm-2.495-.142H9.375V38.573H7.023Z" transform="translate(0.433 -6.946)" fill="#fff"/>
+        <path id="Path_100326" data-name="Path 100326" d="M4.943,40.547H7.437v2.576H4.943Z" transform="translate(-0.053 -6.415)" fill="#4a8bc9"/>
+        <path id="Path_100327" data-name="Path 100327" d="M7.523,43.208H4.886V40.49H7.523Zm-2.495-.142H7.381V40.632H5.028Z" transform="translate(-0.067 -6.43)" fill="#fff"/>
+        <path id="Path_100328" data-name="Path 100328" d="M6.937,40.547H9.431v2.576H6.937Z" transform="translate(0.447 -6.415)" fill="#4a8bc9"/>
+        <path id="Path_100329" data-name="Path 100329" d="M9.518,43.208H6.881V40.49H9.518Zm-2.495-.142H9.375V40.632H7.023Z" transform="translate(0.433 -6.43)" fill="#fff"/>
+        <path id="Path_100330" data-name="Path 100330" d="M11.572,36.428h2.494V39H11.572Z" transform="translate(1.61 -7.449)" fill="#4a8bc9"/>
+        <path id="Path_100331" data-name="Path 100331" d="M14.152,39.089H11.515V36.371h2.637Zm-2.495-.142H14.01V36.513H11.657Z" transform="translate(1.595 -7.463)" fill="#fff"/>
+        <path id="Path_100332" data-name="Path 100332" d="M13.566,36.428H16.06V39H13.566Z" transform="translate(2.11 -7.449)" fill="#4a8bc9"/>
+        <path id="Path_100333" data-name="Path 100333" d="M16.146,39.089H13.509V36.371h2.637Zm-2.495-.142H16V36.513H13.652Z" transform="translate(2.096 -7.463)" fill="#fff"/>
+        <path id="Path_100334" data-name="Path 100334" d="M11.572,38.487h2.494v2.576H11.572Z" transform="translate(1.61 -6.932)" fill="#4a8bc9"/>
+        <path id="Path_100335" data-name="Path 100335" d="M14.152,41.149H11.515V38.43h2.637Zm-2.495-.142H14.01V38.573H11.657Z" transform="translate(1.595 -6.946)" fill="#fff"/>
+        <path id="Path_100336" data-name="Path 100336" d="M13.566,38.487H16.06v2.576H13.566Z" transform="translate(2.11 -6.932)" fill="#4a8bc9"/>
+        <path id="Path_100337" data-name="Path 100337" d="M16.146,41.149H13.509V38.43h2.637Zm-2.495-.142H16V38.573H13.652Z" transform="translate(2.096 -6.946)" fill="#fff"/>
+        <path id="Path_100338" data-name="Path 100338" d="M11.572,40.547h2.494v2.576H11.572Z" transform="translate(1.61 -6.415)" fill="#4a8bc9"/>
+        <path id="Path_100339" data-name="Path 100339" d="M14.152,43.208H11.515V40.49h2.637Zm-2.495-.142H14.01V40.632H11.657Z" transform="translate(1.595 -6.43)" fill="#fff"/>
+        <path id="Path_100340" data-name="Path 100340" d="M13.566,40.547H16.06v2.576H13.566Z" transform="translate(2.11 -6.415)" fill="#4a8bc9"/>
+        <path id="Path_100341" data-name="Path 100341" d="M16.146,43.208H13.509V40.49h2.637Zm-2.495-.142H16V40.632H13.652Z" transform="translate(2.096 -6.43)" fill="#fff"/>
+        <path id="Path_100342" data-name="Path 100342" d="M34.6,36.428h2.494V39H34.6Z" transform="translate(7.387 -7.449)" fill="#4a8bc9"/>
+        <path id="Path_100343" data-name="Path 100343" d="M37.18,39.089H34.543V36.371H37.18Zm-2.495-.142h2.352V36.513H34.685Z" transform="translate(7.372 -7.463)" fill="#fff"/>
+        <path id="Path_100344" data-name="Path 100344" d="M36.594,36.428h2.494V39H36.594Z" transform="translate(7.887 -7.449)" fill="#4a8bc9"/>
+        <path id="Path_100345" data-name="Path 100345" d="M39.174,39.089H36.537V36.371h2.637Zm-2.495-.142h2.352V36.513H36.679Z" transform="translate(7.872 -7.463)" fill="#fff"/>
+        <path id="Path_100346" data-name="Path 100346" d="M34.6,38.487h2.494v2.576H34.6Z" transform="translate(7.387 -6.932)" fill="#4a8bc9"/>
+        <path id="Path_100347" data-name="Path 100347" d="M37.18,41.149H34.543V38.43H37.18Zm-2.495-.142h2.352V38.573H34.685Z" transform="translate(7.372 -6.946)" fill="#fff"/>
+        <path id="Path_100348" data-name="Path 100348" d="M36.594,38.487h2.494v2.576H36.594Z" transform="translate(7.887 -6.932)" fill="#4a8bc9"/>
+        <path id="Path_100349" data-name="Path 100349" d="M39.174,41.149H36.537V38.43h2.637Zm-2.495-.142h2.352V38.573H36.679Z" transform="translate(7.872 -6.946)" fill="#fff"/>
+        <path id="Path_100350" data-name="Path 100350" d="M34.6,40.547h2.494v2.576H34.6Z" transform="translate(7.387 -6.415)" fill="#4a8bc9"/>
+        <path id="Path_100351" data-name="Path 100351" d="M37.18,43.208H34.543V40.49H37.18Zm-2.495-.142h2.352V40.632H34.685Z" transform="translate(7.372 -6.43)" fill="#fff"/>
+        <path id="Path_100352" data-name="Path 100352" d="M36.594,40.547h2.494v2.576H36.594Z" transform="translate(7.887 -6.415)" fill="#4a8bc9"/>
+        <path id="Path_100353" data-name="Path 100353" d="M39.174,43.208H36.537V40.49h2.637Zm-2.495-.142h2.352V40.632H36.679Z" transform="translate(7.872 -6.43)" fill="#fff"/>
+        <path id="Path_100354" data-name="Path 100354" d="M41.228,36.428h2.494V39H41.228Z" transform="translate(9.049 -7.449)" fill="#4a8bc9"/>
+        <path id="Path_100355" data-name="Path 100355" d="M43.809,39.089H41.172V36.371h2.637Zm-2.495-.142h2.352V36.513H41.314Z" transform="translate(9.035 -7.463)" fill="#fff"/>
+        <path id="Path_100356" data-name="Path 100356" d="M43.223,36.428h2.494V39H43.223Z" transform="translate(9.55 -7.449)" fill="#4a8bc9"/>
+        <path id="Path_100357" data-name="Path 100357" d="M45.8,39.089H43.166V36.371H45.8Zm-2.495-.142h2.352V36.513H43.308Z" transform="translate(9.535 -7.463)" fill="#fff"/>
+        <path id="Path_100358" data-name="Path 100358" d="M41.228,38.487h2.494v2.576H41.228Z" transform="translate(9.049 -6.932)" fill="#4a8bc9"/>
+        <path id="Path_100359" data-name="Path 100359" d="M43.809,41.149H41.172V38.43h2.637Zm-2.495-.142h2.352V38.573H41.314Z" transform="translate(9.035 -6.946)" fill="#fff"/>
+        <path id="Path_100360" data-name="Path 100360" d="M43.223,38.487h2.494v2.576H43.223Z" transform="translate(9.55 -6.932)" fill="#4a8bc9"/>
+        <path id="Path_100361" data-name="Path 100361" d="M45.8,41.149H43.166V38.43H45.8Zm-2.495-.142h2.352V38.573H43.308Z" transform="translate(9.535 -6.946)" fill="#fff"/>
+        <path id="Path_100362" data-name="Path 100362" d="M41.228,40.547h2.494v2.576H41.228Z" transform="translate(9.049 -6.415)" fill="#4a8bc9"/>
+        <path id="Path_100363" data-name="Path 100363" d="M43.809,43.208H41.172V40.49h2.637Zm-2.495-.142h2.352V40.632H41.314Z" transform="translate(9.035 -6.43)" fill="#fff"/>
+        <path id="Path_100364" data-name="Path 100364" d="M43.223,40.547h2.494v2.576H43.223Z" transform="translate(9.55 -6.415)" fill="#4a8bc9"/>
+        <path id="Path_100365" data-name="Path 100365" d="M45.8,43.208H43.166V40.49H45.8Zm-2.495-.142h2.352V40.632H43.308Z" transform="translate(9.535 -6.43)" fill="#fff"/>
+        <path id="Path_100366" data-name="Path 100366" d="M41.169,42.549h5.14v.564h-5.14Z" transform="translate(9.034 -5.913)" fill="#676767"/>
+        <path id="Path_100367" data-name="Path 100367" d="M34.54,42.549h5.14v.564H34.54Z" transform="translate(7.371 -5.913)" fill="#676767"/>
+        <path id="Path_100368" data-name="Path 100368" d="M11.512,42.549h5.14v.564h-5.14Z" transform="translate(1.595 -5.913)" fill="#676767"/>
+        <path id="Path_100369" data-name="Path 100369" d="M4.823,42.549h5.14v.564H4.823Z" transform="translate(-0.083 -5.913)" fill="#676767"/>
+        <path id="Path_100370" data-name="Path 100370" d="M28.77,36.428h1.448V47.641H28.77Z" transform="translate(5.924 -7.449)" fill="#3d4a75"/>
+        <path id="Path_100371" data-name="Path 100371" d="M20.231,36.428h1.448V47.641H20.231Z" transform="translate(3.782 -7.449)" fill="#3d4a75"/>
+        <path id="Path_100372" data-name="Path 100372" d="M34.8,34.9l-.966,1.916H19.574L18.608,34.9Z" transform="translate(3.375 -7.833)" fill="#3d4a75"/>
+        <path id="Path_100373" data-name="Path 100373" d="M25.079,42.738H23.532V38.9a.712.712,0,0,1,.712-.712h.124a.712.712,0,0,1,.712.712v3.842Z" transform="translate(4.61 -7.008)" fill="#4a8bc9"/>
+        <path id="Path_100374" data-name="Path 100374" d="M25.192,42.833H23.458V38.855a.879.879,0,0,1,1.734,0v3.978Zm-1.547-.158H25V38.855a.689.689,0,0,0-1.36,0Z" transform="translate(4.591 -7.024)" fill="#fff"/>
+        <path id="Path_100375" data-name="Path 100375" d="M27,42.738H25.453V38.9a.712.712,0,0,1,.712-.712h.124A.712.712,0,0,1,27,38.9v3.842Z" transform="translate(5.092 -7.008)" fill="#4a8bc9"/>
+        <path id="Path_100376" data-name="Path 100376" d="M27.113,42.833H25.379V38.855a.879.879,0,0,1,1.734,0v3.978Zm-1.547-.158h1.36V38.855a.689.689,0,0,0-1.36,0Z" transform="translate(5.073 -7.024)" fill="#fff"/>
+        <path id="Path_100377" data-name="Path 100377" d="M26.97,42.825a.307.307,0,1,1-.3-.325A.318.318,0,0,1,26.97,42.825Z" transform="translate(5.319 -5.926)" fill="#3d4a75"/>
+        <path id="Path_100378" data-name="Path 100378" d="M61.034,45.929v3.936a.507.507,0,0,1-.478.532H1.511a.507.507,0,0,1-.478-.532V45.929a.507.507,0,0,1,.478-.532H60.556A.507.507,0,0,1,61.034,45.929Z" transform="translate(-1.076 -5.713)" fill="#3d4a75"/>
+        <path id="Path_100379" data-name="Path 100379" d="M3.625,41.078c0,1.932-.581,3.49-1.279,3.49a.667.667,0,0,1-.465-.229,5.229,5.229,0,0,1-.833-3.261c0-1.932.582-3.51,1.3-3.51a.068.068,0,0,1,.058.021c.678.062,1.221,1.62,1.221,3.49Z" transform="translate(-1.09 -7.883)" fill="#8ec163"/>
+        <path id="Path_100380" data-name="Path 100380" d="M2.947,40.984H4.325V46.5H2.947Z" transform="translate(-0.554 -6.306)" fill="#a77a4e"/>
+        <path id="Path_100381" data-name="Path 100381" d="M6.008,39.207c0,2.232-.943,4.032-2.075,4.032a1.293,1.293,0,0,1-.755-.264,4.841,4.841,0,0,1-1.352-3.768c0-2.232.943-4.056,2.107-4.056a.14.14,0,0,1,.094.024C5.128,35.247,6.008,37.047,6.008,39.207Z" transform="translate(-0.835 -7.769)" fill="#7ba452"/>
+        <path id="Path_100382" data-name="Path 100382" d="M5.41,38.967C5.41,41.2,4.467,43,3.335,43a.36.36,0,0,1-.157-.024,4.841,4.841,0,0,1-1.352-3.768c0-2.232.943-4.056,2.107-4.056a.14.14,0,0,1,.094.024C4.813,35.7,5.41,37.215,5.41,38.967Z" transform="translate(-0.835 -7.769)" fill="#8ec163"/>
+        <path id="Path_100383" data-name="Path 100383" d="M46,40.984h1.378V46.5H46Z" transform="translate(10.246 -6.306)" fill="#a77a4e"/>
+        <path id="Path_100384" data-name="Path 100384" d="M49.06,39.207c0,2.232-.943,4.032-2.075,4.032a1.293,1.293,0,0,1-.755-.264,4.841,4.841,0,0,1-1.352-3.768c0-2.232.943-4.056,2.107-4.056a.14.14,0,0,1,.094.024c1.1.072,1.981,1.872,1.981,4.032Z" transform="translate(9.965 -7.769)" fill="#7ba452"/>
+        <path id="Path_100385" data-name="Path 100385" d="M48.463,38.967C48.463,41.2,47.52,43,46.388,43a.36.36,0,0,1-.157-.024,4.841,4.841,0,0,1-1.352-3.768c0-2.232.943-4.056,2.107-4.056a.14.14,0,0,1,.094.024c.786.528,1.384,2.04,1.384,3.792Z" transform="translate(9.965 -7.769)" fill="#8ec163"/>
+        <g id="Group_43122" data-name="Group 43122" transform="translate(5.035 11.081)">
+          <path id="Path_100386" data-name="Path 100386" d="M45.313,25.482l-3.142,7.587h-.886l3.142-7.587Z" transform="translate(4.029 -21.276)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100387" data-name="Path 100387" d="M45.612,25.482l-3.142,7.587h-.3l3.142-7.587Z" transform="translate(4.252 -21.276)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100388" data-name="Path 100388" d="M38.831,25.486l-3.142,7.587H34.8l3.142-7.587Z" transform="translate(2.403 -21.275)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100389" data-name="Path 100389" d="M39.131,25.486l-3.142,7.587h-.3l3.142-7.587Z" transform="translate(2.626 -21.275)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100390" data-name="Path 100390" d="M45.313,36.479l-3.142,7.587h-.886l3.142-7.587Z" transform="translate(4.029 -18.517)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100391" data-name="Path 100391" d="M45.612,36.479l-3.142,7.587h-.3l3.142-7.587Z" transform="translate(4.252 -18.517)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100392" data-name="Path 100392" d="M38.831,36.484l-3.142,7.587H34.8l3.142-7.587Z" transform="translate(2.403 -18.516)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100393" data-name="Path 100393" d="M39.131,36.484l-3.142,7.587h-.3l3.142-7.587Z" transform="translate(2.626 -18.516)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100394" data-name="Path 100394" d="M28.344,22.119,23.579,33.628H22.235L27,22.119Z" transform="translate(-0.75 -22.119)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100395" data-name="Path 100395" d="M28.8,22.119,24.034,33.628h-.451l4.765-11.509Z" transform="translate(-0.412 -22.119)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100396" data-name="Path 100396" d="M15.718,25.486l-3.142,7.587h-.886l3.142-7.587Z" transform="translate(-3.395 -21.275)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100397" data-name="Path 100397" d="M16.018,25.486l-3.142,7.587h-.3l3.142-7.587Z" transform="translate(-3.172 -21.275)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100398" data-name="Path 100398" d="M9.086,25.486,5.945,33.074H5.059L8.2,25.486Z" transform="translate(-5.059 -21.275)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100399" data-name="Path 100399" d="M9.386,25.486,6.244,33.074h-.3l3.142-7.587Z" transform="translate(-4.836 -21.275)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100400" data-name="Path 100400" d="M15.718,36.484l-3.142,7.587h-.886l3.142-7.587Z" transform="translate(-3.395 -18.516)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100401" data-name="Path 100401" d="M16.018,36.484l-3.142,7.587h-.3l3.142-7.587Z" transform="translate(-3.172 -18.516)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100402" data-name="Path 100402" d="M9.086,36.484,5.945,44.072H5.059L8.2,36.484Z" transform="translate(-5.059 -18.516)" fill="#fff" opacity="0.3"/>
+          <path id="Path_100403" data-name="Path 100403" d="M9.386,36.484,6.244,44.072h-.3l3.142-7.587Z" transform="translate(-4.836 -18.516)" fill="#fff" opacity="0.3"/>
+        </g>
+        <path id="Path_100404" data-name="Path 100404" d="M22.566,44.509h6.359v1.1H22.566Z" transform="translate(4.368 -5.421)" fill="#3d4a75"/>
+      </g>
+      <path id="Path_100405" data-name="Path 100405" d="M50.06,10.016H38.781A2.255,2.255,0,0,1,36.41,7.9a2.086,2.086,0,0,1,1.262-1.864,1.969,1.969,0,0,1,2.09-2.523,2.432,2.432,0,0,1,3.849-1.319c1.04-1.931,4.3-1.359,4.448.8,1.919-.348,3.332,1.543,2.6,2.853A2.108,2.108,0,0,1,50.06,10.016Z" transform="translate(8.59 0)" fill="#eeeded"/>
+    </g>
+  </g>
+</svg>
